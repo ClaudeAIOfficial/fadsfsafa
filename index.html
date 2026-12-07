@@ -8,6 +8,7 @@
 <style>
   a.missing { color: #00FFFF; text-decoration: underline; }
   a.addr { color: #FFCC33; }
+  .ad-slot { width: 468px; height: 60px; }
   .photo-slot { width: 265px; height: 200px; margin: 16px 0; }
   .counter-slot { display: inline-block; width: 60px; height: 20px; margin: 2px 4px; vertical-align: middle; }
 </style>
@@ -49,7 +50,28 @@ aXYKJTvpd3QifMe27hx7VkL1y6KYZoo2C/KFiJAMBFTMRLgiDO8WlA==<br>
 -----END PGP SIGNATURE-----<br>
 </tt>
 </p>
-(same info as <a class="missing" title="Not in the saved copy">cleartext sig</a> file)
+(same info as <a class="addr" href="http://www.cypherspace.org/adam/address.asc">cleartext sig</a> file)
+</td>
+<td>
+<!-- 468x60 banner slot, same place and size as the original page's ad.
+     To show ads, set AD_CLIENT to your own AdSense publisher ID (ca-pub-...). -->
+<div id="ad-slot" class="ad-slot"></div>
+<script>
+  var AD_CLIENT = ""; // e.g. "ca-pub-0000000000000000"
+  if (AD_CLIENT) {
+    var s = document.createElement("script");
+    s.async = true;
+    s.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" + AD_CLIENT;
+    s.crossOrigin = "anonymous";
+    document.head.appendChild(s);
+    var ins = document.createElement("ins");
+    ins.className = "adsbygoogle";
+    ins.style.cssText = "display:inline-block;width:468px;height:60px";
+    ins.setAttribute("data-ad-client", AD_CLIENT);
+    document.getElementById("ad-slot").appendChild(ins);
+    (window.adsbygoogle = window.adsbygoogle || []).push({});
+  }
+</script>
 </td></tr>
 </table>
 
