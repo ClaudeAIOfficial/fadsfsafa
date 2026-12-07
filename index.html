@@ -7,7 +7,8 @@
      Links marked class="missing" point at subpages that were not in the saved copy. -->
 <style>
   a.missing { color: #00FFFF; text-decoration: underline; }
-  a.addr { color: #FFCC33; }
+  a, a:link, a.missing, a.addr { color: #00FFFF; text-decoration: underline; }
+  a:visited, a.clicked, a.addr.clicked, a.missing.clicked { color: #FFCC33; }
   .ad-slot { width: 468px; height: 60px; }
   .photo-slot { width: 286px; height: 215px; margin: 16px 0; }
   .counter-slot { display: inline-block; width: 60px; height: 20px; margin: 2px 4px; vertical-align: middle; }
@@ -371,5 +372,12 @@ Lend some weight to these links...
 (<a href="index.html">Adam Back</a>) at
 <a href="mailto:adam@cypherspace.org">&lt;adam@cypherspace.org&gt;</a></em>
 
+<script>
+document.querySelectorAll('a').forEach((a,i)=>{
+ const key='archive-link-clicked:'+ (a.getAttribute('href') || 'missing:'+i);
+ try { if(localStorage.getItem(key)) a.classList.add('clicked'); } catch(e){}
+ a.addEventListener('click',()=>{a.classList.add('clicked');try{localStorage.setItem(key,'1')}catch(e){}});
+});
+</script>
 </body>
 </html>
