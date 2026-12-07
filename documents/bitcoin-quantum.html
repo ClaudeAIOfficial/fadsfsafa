@@ -1,40 +1,539 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Bitcoin, Quantum Computing and the Importance of Rational Thinking</title><style>body{background:#000;color:#fff;font-family:"Times New Roman",serif;margin:8px;line-height:1.45}main{max-width:900px}a:link{color:#00ffff}a:visited{color:#ffcc33}aside{border:1px solid #aaa;padding:10px;margin:12px 0}</style></head><body><main><p><a href="/adam/">Back to archived homepage</a></p><h1>Bitcoin, Quantum Computing and the Importance of Rational Thinking</h1><p>December 2026</p><aside><strong>Independent commentary:</strong> This report is an addition to an unofficial archival recreation. Adam Back did not author, publish or endorse it.</aside><h2>Introduction</h2><p>Over the past several years, quantum computing has increasingly become a subject of discussion within the Bitcoin community. Recent developments in quantum research have intensified these conversations, with some suggesting that advances in computational capabilities could eventually undermine the cryptographic foundations upon which Bitcoin operates.</p>
-<p>These concerns deserve serious scientific consideration. However, the discussion has increasingly shifted away from the underlying mathematics and engineering toward speculation, uncertainty and fear. As with any emerging technology, it is important to distinguish between what is theoretically possible, what researchers have experimentally demonstrated and what they can realistically achieve at a meaningful scale.</p>
-<p>The existence of a mathematical algorithm capable of breaking a particular cryptographic construction does not imply that the computational resources necessary to execute that algorithm currently exist. Bitcoin's security should be evaluated through mathematics, empirical evidence and an understanding of the technological landscape rather than speculative timelines or market sentiment.</p>
-<h2>1. The nature of the quantum threat</h2><p>Bitcoin relies on several cryptographic primitives to maintain the integrity of its monetary system. Among these are the SHA-256 hash function and digital signature schemes based on the secp256k1 elliptic curve. Digital signatures establish ownership and authorize transactions, whereas cryptographic hash functions contribute to the integrity of the blockchain, transaction commitments and the proof-of-work consensus mechanism.</p>
-<p>Shor's algorithm demonstrates that a sufficiently capable quantum computer could solve the elliptic curve discrete logarithm problem, potentially allowing an adversary to derive a private key from its corresponding public key. Grover's algorithm offers a theoretical quadratic improvement in certain search problems, with different implications for cryptographic hash functions.</p>
-<p>Neither algorithm represents a universal mechanism for breaking Bitcoin. Different components present different security considerations and require different approaches to mitigation. A potential vulnerability in Bitcoin's signature scheme does not automatically invalidate its proof-of-work mechanism, monetary policy or decentralized consensus.</p>
-<h2>2. The difference between theoretical and practical capability</h2><p>Researchers have made meaningful progress in controlling quantum states, improving gate fidelity and developing error-correction techniques. Nevertheless, considerable engineering challenges remain. Quantum systems are particularly sensitive to environmental interference, computational errors and the loss of quantum coherence. Executing complex algorithms requires maintaining computational accuracy across large numbers of operations.</p>
-<p>A physical qubit represents an individual quantum information carrier. A logical qubit uses an error-correcting construction involving physical qubits to preserve information and enable more reliable computation. Depending on the underlying architecture, error rates and computational requirements, creating a useful logical qubit can require considerable physical resources.</p>
-<p>An announcement concerning the number of physical qubits in a quantum processor therefore provides only limited information about its ability to perform cryptographically relevant computations. The relevant question is whether a system possesses sufficient reliable logical qubits, gate performance, computational depth and error correction to execute a complete attack against a real cryptographic target. The theoretical possibility of such an attack does not establish that the necessary machine exists today.</p>
-<h2>3. Quantum computing is not an unexpected development</h2><p>Peter Shor introduced his quantum factoring and discrete logarithm algorithms in 1994, long before Bitcoin's creation. Cryptographers have spent decades investigating the implications of quantum computing for digital signatures, encryption and secure communications.</p>
-<p>Post-quantum cryptography has consequently developed into an extensive field of research involving mathematical constructions designed to resist attacks from both classical and quantum computers. The publication of post-quantum cryptographic standards represents a continuation of this research rather than evidence of an immediate cryptographic emergency.</p>
-<p>Governments, research institutions and technology companies have legitimate reasons to prepare early. Large infrastructure migrations can take years, and certain categories of encrypted information must remain confidential for decades. Bitcoin has a different security model from conventional encrypted communications, although it faces its own long-term challenges. Preparing for a potential future threat does not necessarily mean that the threat has already materialized.</p>
-<h2>4. Bitcoin possesses the ability to adapt</h2><p>Bitcoin is a decentralized monetary network governed by consensus rules. Although changing these rules requires substantial technical consideration and coordination, Bitcoin's history demonstrates that carefully designed improvements are possible. The introduction of Segregated Witness and Taproot illustrates how the protocol can incorporate new technical capabilities without abandoning its fundamental monetary properties.</p>
-<p>Future cryptographic improvements could potentially introduce quantum-resistant signature schemes or alternative spending conditions. Several families of post-quantum cryptography offer promising research directions, including hash-based signatures and lattice-based constructions.</p>
-<p>Bitcoin developers must consider signature sizes, verification performance, storage requirements, implementation complexity, hardware wallet compatibility and the long-term implications for decentralization. A cryptographic construction that performs adequately in a laboratory may introduce unacceptable costs when deployed across a globally distributed monetary network. The objective should be to identify technically sound solutions, evaluate their trade-offs and establish practical migration mechanisms before they become necessary.</p>
-<h2>5. The importance of public-key exposure</h2><p>Not all Bitcoin outputs present identical exposure to a hypothetical quantum adversary. Certain Bitcoin output constructions conceal the public key behind a cryptographic hash until the owner spends the associated coins. Other constructions, including early pay-to-public-key outputs and Taproot outputs, expose public-key information directly. Address reuse can also result in previously concealed public keys becoming publicly available.</p>
-<p>A sufficiently powerful quantum computer could theoretically target exposed public keys. Attacking an output whose public key remains concealed would present a different computational problem, although spending such an output could reveal the public key before transaction confirmation. Public-key concealment should therefore not be confused with complete quantum resistance.</p>
-<p>A comprehensive migration strategy would need to account for different output types, transaction behavior, inactive wallets and coins whose owners may no longer possess the necessary private keys. These technical and economic questions deserve careful examination rather than simplistic declarations that Bitcoin is either entirely secure or entirely compromised.</p>
-<h2>6. The challenge of dormant Bitcoin</h2><p>Some early Bitcoin outputs expose public keys directly. Their owners may have lost access to the corresponding private keys, abandoned their wallets or deliberately chosen not to move their holdings. A migration strategy that depends entirely on active participation from existing owners may therefore leave certain outputs vulnerable.</p>
-<p>This creates a difficult question concerning the treatment of coins that do not migrate to quantum-resistant spending conditions. Should the network continue recognizing existing spending rules indefinitely, or should it introduce restrictions after a sufficiently long migration period? How would such restrictions affect Bitcoin's established property rights and expectations concerning monetary sovereignty?</p>
-<p>Any proposal involving restrictions on existing coins would require exceptional scrutiny, broad discussion and consideration of the consequences for Bitcoin's credibility. The technical ability to introduce a new signature algorithm does not automatically resolve every economic or philosophical question associated with its adoption.</p>
-<h2>7. Why Bitcoin's conservatism is valuable</h2><p>A monetary network securing substantial economic value cannot approach protocol changes in the same manner as a conventional software application. Errors in consensus-critical code can have irreversible consequences. Introducing a new cryptographic primitive prematurely could create vulnerabilities that are more immediate than the hypothetical threat it intends to address.</p>
-<p>Post-quantum constructions must undergo extensive cryptanalysis, implementation review and practical evaluation. Their security assumptions must remain open to examination, and their integration must preserve the ability of ordinary participants to independently verify the network.</p>
-<p>Research can proceed today without requiring immediate consensus changes. Developers can investigate alternative constructions, build experimental implementations and evaluate migration mechanisms without prematurely committing the network to a particular solution.</p>
-<h2>8. Quantum computing and Bitcoin mining</h2><p>Bitcoin's proof-of-work mechanism relies on repeated evaluations of SHA-256. Quantum search algorithms could theoretically offer advantages in certain computational settings, but translating these advantages into practical mining performance presents additional difficulties.</p>
-<p>Bitcoin mining operates within a competitive environment involving highly specialized classical hardware, energy expenditure and continuously changing computational targets. A theoretical reduction in the number of search operations does not directly translate into an equivalent economic advantage. Quantum hardware introduces its own costs, including error correction, operating requirements and the execution time of quantum circuits.</p>
-<p>Bitcoin adjusts its mining difficulty in response to changes in the aggregate computational capabilities of the network. This adjustment does not eliminate every potential concern regarding mining centralization, but it does demonstrate that Bitcoin's mining mechanism already accommodates changes in computational performance. The transition from CPUs to GPUs, followed by FPGAs and specialized ASICs, significantly altered the economics of mining. Quantum mining would introduce different technical considerations, but its implications must still be evaluated through actual computational performance and economic feasibility.</p>
-<h2>9. Fear is not a cryptographic argument</h2><p>Financial markets frequently respond to uncertainty before the underlying technical facts become clear. Quantum computing presents particularly fertile ground for speculation because the subject involves complex mathematics, unfamiliar terminology and technological developments that are difficult for most people to independently evaluate.</p>
-<p>A research announcement can consequently generate interpretations that extend far beyond what the researchers themselves have demonstrated. A larger quantum processor becomes a supposed threat to Bitcoin, a new error-correction experiment becomes evidence of imminent private-key recovery, and a projected technological milestone becomes a definitive deadline for the collapse of public-key cryptography. These interpretations frequently omit the assumptions upon which the original research depends.</p>
-<p>Scientific progress should be welcomed, but evaluating its consequences requires understanding the experimental conditions, computational resources and limitations involved. No one can reliably provide an exact date upon which a cryptographically relevant quantum computer will become operational. Technological breakthroughs may accelerate progress, while unexpected engineering obstacles may delay it.</p>
-<h2>10. What responsible preparation looks like</h2><p>The Bitcoin community should continue supporting research into post-quantum cryptography and practical migration mechanisms. Researchers should investigate the computational requirements of potential attacks, evaluate competing signature constructions and develop realistic estimates based on transparent assumptions.</p>
-<p>Wallet developers should examine how future cryptographic changes might affect key management, transaction construction and user experience. Protocol developers should consider how additional spending conditions could interact with existing consensus rules. Bitcoin users should maintain good security practices, understand the characteristics of their wallets and follow credible technical discussions.</p>
-<p>The objective is to establish a position from which the network can respond intelligently if the evidence indicates that a transition has become necessary. There is little benefit in rushing toward untested products that advertise quantum resistance without demonstrating their security. Any proposed solution should withstand independent analysis and explain precisely which threat model it addresses.</p>
-<h2>11. Bitcoin's future remains an engineering question</h2><p>Bitcoin has existed through successive periods of technological uncertainty, economic criticism and predictions of failure. Its continued operation does not guarantee immunity from every future challenge. What Bitcoin does possess is an open protocol, a publicly observable security model and a global community capable of independently investigating proposed improvements.</p>
-<p>Quantum computing will continue developing, and cryptography will continue developing alongside it. The relationship between computational capabilities and cryptographic security has always involved adaptation. Bitcoin participates in that same technological process.</p>
-<p>A person can recognize the importance of post-quantum research, support responsible protocol development and remain confident in Bitcoin's ability to confront future engineering challenges without claiming that every uncertainty has already been resolved.</p>
-<h2>12. Meet Sat</h2><p>Sat is an ordinary person who believes in Bitcoin. Every morning, he opens his computer and encounters another headline explaining why Bitcoin is supposedly approaching its inevitable end. One day the subject is government regulation, another day it is energy consumption, and today it is quantum computing.</p>
-<p>Rather than dismissing these concerns or accepting them at face value, Sat opens the research paper, reads the technical discussion and attempts to understand what the researchers have actually accomplished. When he encounters something unfamiliar, he investigates further, learning about logical qubits, error correction, digital signatures and the distinction between mathematical possibility and practical computational capability.</p>
-<p>Sat understands that quantum computing is real and that Bitcoin developers and cryptographers have legitimate work ahead of them. He supports that research without pretending to know when a cryptographically relevant quantum computer will exist or assuming that Bitcoin will never encounter another technical challenge.</p>
-<p>As the discussion continues, Sat keeps his Bitcoin hat on and patiently follows the evidence. He understands that responsible preparation takes time and that uncertainty is not a reason to abandon rational thinking. The idea behind the Sat meme is to encourage the same attitude in others: remain curious, do your research, acknowledge genuine risks and avoid letting speculative headlines dictate your understanding of the technology. Be like Sat.</p><hr><p><a href="/adam/">Back to archived homepage</a></p></main></body></html>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Bitcoin and Quantum Computing</title><style>html{background:white;color:black}body{margin:8px}pre{font-family:monospace;font-size:13px;font-weight:400;line-height:normal;white-space:pre;margin:1em 0;tab-size:8}</style></head><body><pre>Independent Technical Commentary                         December 2026
+Document: bitcoin-quantum                           Unofficial archive
+Category: Informational
+
+
+                    Bitcoin and Quantum Computing
+                 The Importance of Rational Thinking
+
+
+Status of This Memo
+
+   This document is independent technical commentary. It is not an
+   IETF Internet-Draft, RFC, or a publication authored or endorsed
+   by Adam Back.
+
+Abstract
+
+   This memo examines the implications of quantum computation for
+   Bitcoin's digital signatures, proof-of-work and long-term
+   security. It distinguishes theoretical attacks from practical
+   capabilities and considers the requirements of a possible
+   post-quantum migration.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Independent commentary                                        [Page 1]
+----------------------------------------------------------------------
+
+INDEPENDENT MEMO                                         December 2026
+
+
+Table of Contents
+
+   1.  Introduction                                                  3
+   2.  The nature of the quantum threat                              3
+   3.  The difference between theoretical and practical capability   4
+   4.  Quantum computing is not an unexpected development            4
+   5.  Bitcoin possesses the ability to adapt                        5
+   6.  The importance of public-key exposure                         5
+   7.  The challenge of dormant Bitcoin                              6
+   8.  Why Bitcoin's conservatism is valuable                        6
+   9.  Quantum computing and Bitcoin mining                          7
+   10.  Fear is not a cryptographic argument                         7
+   11.  What responsible preparation looks like                      8
+   12.  Bitcoin's future remains an engineering question             8
+   13.  Meet Sat                                                     9
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Independent commentary                                        [Page 2]
+----------------------------------------------------------------------
+
+INDEPENDENT MEMO                                         December 2026
+
+
+1.  Introduction
+
+   Over the past several years, quantum computing has increasingly
+   become a subject of discussion within the Bitcoin community.
+   Recent developments in quantum research have intensified these
+   conversations, with some suggesting that advances in
+   computational capabilities could eventually undermine the
+   cryptographic foundations upon which Bitcoin operates.
+
+   These concerns deserve serious scientific consideration. However,
+   the discussion has increasingly shifted away from the underlying
+   mathematics and engineering toward speculation, uncertainty and
+   fear. As with any emerging technology, it is important to
+   distinguish between what is theoretically possible, what
+   researchers have experimentally demonstrated and what they can
+   realistically achieve at a meaningful scale.
+
+   The existence of a mathematical algorithm capable of breaking a
+   particular cryptographic construction does not imply that the
+   computational resources necessary to execute that algorithm
+   currently exist. Bitcoin's security should be evaluated through
+   mathematics, empirical evidence and an understanding of the
+   technological landscape rather than speculative timelines or
+   market sentiment.
+
+2.  The nature of the quantum threat
+
+   Bitcoin relies on several cryptographic primitives to maintain
+   the integrity of its monetary system. Among these are the SHA-256
+   hash function and digital signature schemes based on the
+   secp256k1 elliptic curve. Digital signatures establish ownership
+   and authorize transactions, whereas cryptographic hash functions
+   contribute to the integrity of the blockchain, transaction
+   commitments and the proof-of-work consensus mechanism.
+
+   Shor's algorithm demonstrates that a sufficiently capable quantum
+   computer could solve the elliptic curve discrete logarithm
+   problem, potentially allowing an adversary to derive a private
+   key from its corresponding public key. Grover's algorithm offers
+   a theoretical quadratic improvement in certain search problems,
+   with different implications for cryptographic hash functions.
+
+   Neither algorithm represents a universal mechanism for breaking
+   Bitcoin. Different components present different security
+   considerations and require different approaches to mitigation. A
+   potential vulnerability in Bitcoin's signature scheme does not
+   automatically invalidate its proof-of-work mechanism, monetary
+   policy or decentralized consensus.
+
+
+
+
+
+
+Independent commentary                                        [Page 3]
+----------------------------------------------------------------------
+
+INDEPENDENT MEMO                                         December 2026
+
+
+3.  The difference between theoretical and practical capability
+
+   Researchers have made meaningful progress in controlling quantum
+   states, improving gate fidelity and developing error-correction
+   techniques. Nevertheless, considerable engineering challenges
+   remain. Quantum systems are particularly sensitive to
+   environmental interference, computational errors and the loss of
+   quantum coherence. Executing complex algorithms requires
+   maintaining computational accuracy across large numbers of
+   operations.
+
+   A physical qubit represents an individual quantum information
+   carrier. A logical qubit uses an error-correcting construction
+   involving physical qubits to preserve information and enable more
+   reliable computation. Depending on the underlying architecture,
+   error rates and computational requirements, creating a useful
+   logical qubit can require considerable physical resources.
+
+   An announcement concerning the number of physical qubits in a
+   quantum processor therefore provides only limited information
+   about its ability to perform cryptographically relevant
+   computations. The relevant question is whether a system possesses
+   sufficient reliable logical qubits, gate performance,
+   computational depth and error correction to execute a complete
+   attack against a real cryptographic target. The theoretical
+   possibility of such an attack does not establish that the
+   necessary machine exists today.
+
+4.  Quantum computing is not an unexpected development
+
+   Peter Shor introduced his quantum factoring and discrete
+   logarithm algorithms in 1994, long before Bitcoin's creation.
+   Cryptographers have spent decades investigating the implications
+   of quantum computing for digital signatures, encryption and
+   secure communications.
+
+   Post-quantum cryptography has consequently developed into an
+   extensive field of research involving mathematical constructions
+   designed to resist attacks from both classical and quantum
+   computers. The publication of post-quantum cryptographic
+   standards represents a continuation of this research rather than
+   evidence of an immediate cryptographic emergency.
+
+   Governments, research institutions and technology companies have
+   legitimate reasons to prepare early. Large infrastructure
+   migrations can take years, and certain categories of encrypted
+   information must remain confidential for decades. Bitcoin has a
+   different security model from conventional encrypted
+   communications, although it faces its own long-term challenges.
+   Preparing for a potential future threat does not necessarily mean
+   that the threat has already materialized.
+
+
+
+Independent commentary                                        [Page 4]
+----------------------------------------------------------------------
+
+INDEPENDENT MEMO                                         December 2026
+
+
+5.  Bitcoin possesses the ability to adapt
+
+   Bitcoin is a decentralized monetary network governed by consensus
+   rules. Although changing these rules requires substantial
+   technical consideration and coordination, Bitcoin's history
+   demonstrates that carefully designed improvements are possible.
+   The introduction of Segregated Witness and Taproot illustrates
+   how the protocol can incorporate new technical capabilities
+   without abandoning its fundamental monetary properties.
+
+   Future cryptographic improvements could potentially introduce
+   quantum-resistant signature schemes or alternative spending
+   conditions. Several families of post-quantum cryptography offer
+   promising research directions, including hash-based signatures
+   and lattice-based constructions.
+
+   Bitcoin developers must consider signature sizes, verification
+   performance, storage requirements, implementation complexity,
+   hardware wallet compatibility and the long-term implications for
+   decentralization. A cryptographic construction that performs
+   adequately in a laboratory may introduce unacceptable costs when
+   deployed across a globally distributed monetary network. The
+   objective should be to identify technically sound solutions,
+   evaluate their trade-offs and establish practical migration
+   mechanisms before they become necessary.
+
+6.  The importance of public-key exposure
+
+   Not all Bitcoin outputs present identical exposure to a
+   hypothetical quantum adversary. Certain Bitcoin output
+   constructions conceal the public key behind a cryptographic hash
+   until the owner spends the associated coins. Other constructions,
+   including early pay-to-public-key outputs and Taproot outputs,
+   expose public-key information directly. Address reuse can also
+   result in previously concealed public keys becoming publicly
+   available.
+
+   A sufficiently powerful quantum computer could theoretically
+   target exposed public keys. Attacking an output whose public key
+   remains concealed would present a different computational
+   problem, although spending such an output could reveal the public
+   key before transaction confirmation. Public-key concealment
+   should therefore not be confused with complete quantum
+   resistance.
+
+   A comprehensive migration strategy would need to account for
+   different output types, transaction behavior, inactive wallets
+   and coins whose owners may no longer possess the necessary
+   private keys. These technical and economic questions deserve
+   careful examination rather than simplistic declarations that
+   Bitcoin is either entirely secure or entirely compromised.
+
+
+
+Independent commentary                                        [Page 5]
+----------------------------------------------------------------------
+
+INDEPENDENT MEMO                                         December 2026
+
+
+7.  The challenge of dormant Bitcoin
+
+   Some early Bitcoin outputs expose public keys directly. Their
+   owners may have lost access to the corresponding private keys,
+   abandoned their wallets or deliberately chosen not to move their
+   holdings. A migration strategy that depends entirely on active
+   participation from existing owners may therefore leave certain
+   outputs vulnerable.
+
+   This creates a difficult question concerning the treatment of
+   coins that do not migrate to quantum-resistant spending
+   conditions. Should the network continue recognizing existing
+   spending rules indefinitely, or should it introduce restrictions
+   after a sufficiently long migration period? How would such
+   restrictions affect Bitcoin's established property rights and
+   expectations concerning monetary sovereignty?
+
+   Any proposal involving restrictions on existing coins would
+   require exceptional scrutiny, broad discussion and consideration
+   of the consequences for Bitcoin's credibility. The technical
+   ability to introduce a new signature algorithm does not
+   automatically resolve every economic or philosophical question
+   associated with its adoption.
+
+8.  Why Bitcoin's conservatism is valuable
+
+   A monetary network securing substantial economic value cannot
+   approach protocol changes in the same manner as a conventional
+   software application. Errors in consensus-critical code can have
+   irreversible consequences. Introducing a new cryptographic
+   primitive prematurely could create vulnerabilities that are more
+   immediate than the hypothetical threat it intends to address.
+
+   Post-quantum constructions must undergo extensive cryptanalysis,
+   implementation review and practical evaluation. Their security
+   assumptions must remain open to examination, and their
+   integration must preserve the ability of ordinary participants to
+   independently verify the network.
+
+   Research can proceed today without requiring immediate consensus
+   changes. Developers can investigate alternative constructions,
+   build experimental implementations and evaluate migration
+   mechanisms without prematurely committing the network to a
+   particular solution.
+
+
+
+
+
+
+
+
+
+
+Independent commentary                                        [Page 6]
+----------------------------------------------------------------------
+
+INDEPENDENT MEMO                                         December 2026
+
+
+9.  Quantum computing and Bitcoin mining
+
+   Bitcoin's proof-of-work mechanism relies on repeated evaluations
+   of SHA-256. Quantum search algorithms could theoretically offer
+   advantages in certain computational settings, but translating
+   these advantages into practical mining performance presents
+   additional difficulties.
+
+   Bitcoin mining operates within a competitive environment
+   involving highly specialized classical hardware, energy
+   expenditure and continuously changing computational targets. A
+   theoretical reduction in the number of search operations does not
+   directly translate into an equivalent economic advantage. Quantum
+   hardware introduces its own costs, including error correction,
+   operating requirements and the execution time of quantum
+   circuits.
+
+   Bitcoin adjusts its mining difficulty in response to changes in
+   the aggregate computational capabilities of the network. This
+   adjustment does not eliminate every potential concern regarding
+   mining centralization, but it does demonstrate that Bitcoin's
+   mining mechanism already accommodates changes in computational
+   performance. The transition from CPUs to GPUs, followed by FPGAs
+   and specialized ASICs, significantly altered the economics of
+   mining. Quantum mining would introduce different technical
+   considerations, but its implications must still be evaluated
+   through actual computational performance and economic
+   feasibility.
+
+10.  Fear is not a cryptographic argument
+
+   Financial markets frequently respond to uncertainty before the
+   underlying technical facts become clear. Quantum computing
+   presents particularly fertile ground for speculation because the
+   subject involves complex mathematics, unfamiliar terminology and
+   technological developments that are difficult for most people to
+   independently evaluate.
+
+   A research announcement can consequently generate interpretations
+   that extend far beyond what the researchers themselves have
+   demonstrated. A larger quantum processor becomes a supposed
+   threat to Bitcoin, a new error-correction experiment becomes
+   evidence of imminent private-key recovery, and a projected
+   technological milestone becomes a definitive deadline for the
+   collapse of public-key cryptography. These interpretations
+   frequently omit the assumptions upon which the original research
+   depends.
+
+   Scientific progress should be welcomed, but evaluating its
+   consequences requires understanding the experimental conditions,
+   computational resources and limitations involved. No one can
+   reliably provide an exact date upon which a cryptographically
+
+
+Independent commentary                                        [Page 7]
+----------------------------------------------------------------------
+
+INDEPENDENT MEMO                                         December 2026
+
+
+   relevant quantum computer will become operational. Technological
+   breakthroughs may accelerate progress, while unexpected
+   engineering obstacles may delay it.
+
+11.  What responsible preparation looks like
+
+   The Bitcoin community should continue supporting research into
+   post-quantum cryptography and practical migration mechanisms.
+   Researchers should investigate the computational requirements of
+   potential attacks, evaluate competing signature constructions and
+   develop realistic estimates based on transparent assumptions.
+
+   Wallet developers should examine how future cryptographic changes
+   might affect key management, transaction construction and user
+   experience. Protocol developers should consider how additional
+   spending conditions could interact with existing consensus rules.
+   Bitcoin users should maintain good security practices, understand
+   the characteristics of their wallets and follow credible
+   technical discussions.
+
+   The objective is to establish a position from which the network
+   can respond intelligently if the evidence indicates that a
+   transition has become necessary. There is little benefit in
+   rushing toward untested products that advertise quantum
+   resistance without demonstrating their security. Any proposed
+   solution should withstand independent analysis and explain
+   precisely which threat model it addresses.
+
+12.  Bitcoin's future remains an engineering question
+
+   Bitcoin has existed through successive periods of technological
+   uncertainty, economic criticism and predictions of failure. Its
+   continued operation does not guarantee immunity from every future
+   challenge. What Bitcoin does possess is an open protocol, a
+   publicly observable security model and a global community capable
+   of independently investigating proposed improvements.
+
+   Quantum computing will continue developing, and cryptography will
+   continue developing alongside it. The relationship between
+   computational capabilities and cryptographic security has always
+   involved adaptation. Bitcoin participates in that same
+   technological process.
+
+   A person can recognize the importance of post-quantum research,
+   support responsible protocol development and remain confident in
+   Bitcoin's ability to confront future engineering challenges
+   without claiming that every uncertainty has already been
+   resolved.
+
+
+
+
+
+
+Independent commentary                                        [Page 8]
+----------------------------------------------------------------------
+
+INDEPENDENT MEMO                                         December 2026
+
+
+13.  Meet Sat
+
+   Sat is an ordinary person who believes in Bitcoin. Every morning,
+   he opens his computer and encounters another headline explaining
+   why Bitcoin is supposedly approaching its inevitable end. One day
+   the subject is government regulation, another day it is energy
+   consumption, and today it is quantum computing.
+
+   Rather than dismissing these concerns or accepting them at face
+   value, Sat opens the research paper, reads the technical
+   discussion and attempts to understand what the researchers have
+   actually accomplished. When he encounters something unfamiliar,
+   he investigates further, learning about logical qubits, error
+   correction, digital signatures and the distinction between
+   mathematical possibility and practical computational capability.
+
+   Sat understands that quantum computing is real and that Bitcoin
+   developers and cryptographers have legitimate work ahead of them.
+   He supports that research without pretending to know when a
+   cryptographically relevant quantum computer will exist or
+   assuming that Bitcoin will never encounter another technical
+   challenge.
+
+   As the discussion continues, Sat keeps his Bitcoin hat on and
+   patiently follows the evidence. He understands that responsible
+   preparation takes time and that uncertainty is not a reason to
+   abandon rational thinking. The idea behind the Sat meme is to
+   encourage the same attitude in others: remain curious, do your
+   research, acknowledge genuine risks and avoid letting speculative
+   headlines dictate your understanding of the technology. Be like
+   Sat.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Independent commentary                                        [Page 9]
+----------------------------------------------------------------------</pre></body></html>
